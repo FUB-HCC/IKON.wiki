@@ -1,6 +1,6 @@
 To deliver software packages efficiently, we use docker. Each software package is capsule in a container and deployed via docker-compose. This page should give you an overview of the different container we use and how they interact with each other.  
 
-## Infrastructure Graphic
+## Overview
 <p><img src="https://user-images.githubusercontent.com/9446872/63084960-ad742300-bf4c-11e9-8bfb-b192e8baa1e4.png" width="700px"></p>
 
 ## List of containers 
