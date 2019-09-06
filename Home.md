@@ -1,4 +1,8 @@
+# IKON Wiki 
 Welcome to the IKON wiki!
+
+## Containerism and Docker 
+To deliver software packages efficiently, we use docker. Each software package is capsule in a container and deployed via docker-compose. This page should give you an overview of the different container we use and how they interact with each other.  
 
 ### Controller 
 The Controller serves the Frontend, also known as IKON Projektor.
@@ -14,4 +18,3 @@ The Compute-Server handles the machine learning tasks. Among other things, it is
 
 ### The MediaWiki Connector (MWC)
 The Museum für Naturkunde Berlin (MfN) is providing data through there MediaWiki also known as VIA. The MediaWikiConnector acts as an adapter.  The Adapter handles the login und consumes the MediaWiki API.
-
