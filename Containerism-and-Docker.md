@@ -18,7 +18,7 @@ The Database stores the data from the MediaWiki (VIA) and the scraped data from 
 The Compute-Server handles the machine learning tasks. Among other things, it is mainly responsible for the clustering. 
 
 - **The MediaWiki Connector (MWC)**  
-The Museum für Naturkunde Berlin (MfN) is providing data through there MediaWiki also known as VIA. The MediaWikiConnector acts as an adapter.  The Adapter handles the login und consumes the MediaWiki API.
+The Museum für Naturkunde Berlin (MfN) is providing data through there MediaWiki also known as VIA. The MediaWiki Connector acts as an adapter.  The Adapter handles the login und consumes the MediaWiki API.
 
 ## Internal and external ports
 
