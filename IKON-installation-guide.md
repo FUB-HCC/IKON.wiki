@@ -1,5 +1,6 @@
 ![IKON-Logo](https://camo.githubusercontent.com/39f6cc33d4deb59597e900d891f63a9afe82ebc7/68747470733a2f2f7777772e6d692e66752d6265726c696e2e64652f656e2f696e662f67726f7570732f6863632f72657365617263682f70726f6a656374732f696b6f6e2f494b4f4e2d4c6f676f2e706e673f77696474683d353030)
 
+The visualization prototype consist of a web frontend and a backend. in order to install it, do the following: 
 1) Install and run [IKON backend](https://github.com/FUB-HCC/IKON-backend)
 2) Install and run [IKON frontend](https://github.com/FUB-HCC/IKON-projektor)
 
