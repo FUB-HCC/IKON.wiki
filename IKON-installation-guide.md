@@ -4,7 +4,7 @@ The visualization prototype consist of a web frontend and a backend. in order to
 1) Install and run [IKON backend](https://github.com/FUB-HCC/IKON-backend)
 2) Install and run [IKON frontend](https://github.com/FUB-HCC/IKON-projektor)
 
-The system and the API are described here:
+The system and the APIs are described here:
 - [Container Overview](https://github.com/FUB-HCC/IKON/wiki/Containerization-and-Docker)
 - [Data Access Layer (API documentation)](https://fub-hcc.github.io/IKON/docs/dal.html)
 - [MediaWiki Connector (API documentation)](https://fub-hcc.github.io/IKON/docs/mwc.html)
