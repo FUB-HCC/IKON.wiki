@@ -3,9 +3,8 @@
 An overview of the system can be found here:
 - [Container Overview](https://github.com/FUB-HCC/IKON/wiki/Containerization-and-Docker)
 
-The visualization prototype consist of a web frontend and a backend. They have to be installed separately: 
-- [IKON backend](https://github.com/FUB-HCC/IKON-backend)
-- [IKON frontend](https://github.com/FUB-HCC/IKON-projektor)
+The visualization prototype can be installed in the following way: 
+- [Step-by-step installation manual](https://github.com/FUB-HCC/IKON-backend/blob/master/README.md)
 
 The APIs are described here:
 - [Data Access Layer (API documentation)](https://fub-hcc.github.io/IKON/docs/dal.html)
